@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guruvaaram Swamikal Kerala Jyothida Nilayam</title>
+  <meta name="description" content="Traditional Kerala astrology services including horoscope reading, marriage matching, vastu consultation, online astrology consultation, and numerology." />
+  <style>
+    :root {
+      --maroon: #6d0000;
+      --gold: #f2c14e;
+      --gold-dark: #d4a017;
+      --cream: #fff8e7;
+      --text: #2b1a00;
+      --green: #0d7a3d;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, 'Times New Roman', serif;
+      background: linear-gradient(180deg, #5a0000, #8b0000 35%, #5a0000);
+      color: var(--text);
+    }
+
+    a { text-decoration: none; color: inherit; }
+
+    .container {
+      width: min(1200px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    .top-bar {
+      background: var(--green);
+      color: white;
+      padding: 10px 0;
+      font-size: 0.95rem;
+    }
+
+    .top-bar .container {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    header {
+      background: radial-gradient(circle at top, #a30000, #5a0000 70%);
+      color: var(--gold);
+      border-bottom: 4px solid var(--gold);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.35);
+    }
+
+    .hero {
+      padding: 30px 0 40px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      margin: 0;
+      font-size: clamp(2rem, 5vw, 4rem);
+      letter-spacing: 2px;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+    }
+
+    .hero h2 {
+      margin: 10px 0 18px;
+      font-size: clamp(1.1rem, 2vw, 1.8rem);
+      font-weight: normal;
+      color: #ffe9a9;
+    }
+
+    .tagline {
+      display: inline-block;
+      background: linear-gradient(90deg, #d4a017, #ffdf7e, #d4a017);
+      color: #5a0000;
+      padding: 12px 24px;
+      border-radius: 999px;
+      font-weight: bold;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+    }
+
+    nav {
+      background: var(--gold);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav li a {
+      display: block;
+      padding: 16px 20px;
+      font-weight: bold;
+      color: #4a0000;
+    }
+
+    nav li a:hover {
+      background: rgba(255,255,255,0.25);
+    }
+
+    section {
+      padding: 60px 0;
+    }
+
+    .card {
+      background: var(--cream);
+      border: 3px solid var(--gold);
+      border-radius: 20px;
+      padding: 30px;
+      box-shadow: 0 10px 24px rgba(0,0,0,0.2);
+    }
+
+    .section-title {
+      text-align: center;
+      color: var(--gold);
+      font-size: 2.2rem;
+      margin-bottom: 30px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .intro {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 30px;
+      align-items: center;
+    }
+
+    .portrait {
+      background: linear-gradient(135deg, #7b0000, #c76b00);
+      border-radius: 20px;
+      min-height: 380px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff4cc;
+      text-align: center;
+      padding: 20px;
+      font-size: 1.4rem;
+      font-weight: bold;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+
+    .service {
+      background: linear-gradient(180deg, #fffdf6, #fff4d0);
+      border: 2px solid var(--gold-dark);
+      border-radius: 16px;
+      padding: 24px;
+      text-align: center;
+      font-weight: bold;
+      color: #6d0000;
+    }
+
+    .branches {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .branch {
+      background: #fff;
+      border-radius: 16px;
+      border: 2px solid var(--gold);
+      padding: 20px;
+    }
+
+    .branch h3 {
+      margin-top: 0;
+      color: #6d0000;
+      font-size: 1.2rem;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .contact-item {
+      background: #fff;
+      border: 2px solid var(--gold);
+      border-radius: 16px;
+      padding: 20px;
+    }
+
+    .cta {
+      text-align: center;
+      margin-top: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #25d366;
+      color: white;
+      padding: 14px 28px;
+      border-radius: 999px;
+      font-weight: bold;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+    }
+
+    footer {
+      background: #3f0000;
+      color: #f7e7a9;
+      text-align: center;
+      padding: 25px 15px;
+      border-top: 3px solid var(--gold);
+    }
+
+    @media (max-width: 768px) {
+      .intro {
+        grid-template-columns: 1fr;
+      }
+
+      .hero h1 {
+        letter-spacing: 1px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="top-bar">
+    <div class="container">
+      <div>📞 Phone: 95002 80673</div>
+      <div>💬 WhatsApp: 95002 80673</div>
+      <div>🌐 www.guruvaramswamikal.com</div>
+    </div>
+  </div>
+
+  <header>
+    <div class="container hero">
+      <h1>GURUVARAM SWAMIKAL</h1>
+      <h2>KERALA JYOTHIDA NILAYAM</h2>
+      <div class="tagline">
+        Horoscope Reading • Marriage Matching • Vastu • Online Astrology • Numerology / Palmistry
+      </div>
+    </div>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About Us</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#branches">Branches</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section id="home">
+    <div class="container">
+      <div class="card intro">
+        <div>
+          <h2 style="color:#6d0000; margin-top:0;">Welcome to Guruvaaram Swamikal</h2>
+          <p>
+            Trusted traditional Kerala astrology services with years of spiritual experience.
+            We provide accurate predictions and practical remedies for family, marriage,
+            career, business, and personal life.
+          </p>
+          <p>
+            Our consultations are available in person and online via phone and WhatsApp.
+          </p>
+        </div>
+        <div class="portrait">
+          Traditional Kerala Jyothidar Consultation
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="container">
+      <h2 class="section-title">Our Services</h2>
+      <div class="services">
+        <div class="service">Horoscope Reading</div>
+        <div class="service">Marriage Matching</div>
+        <div class="service">Vastu Consultation</div>
+        <div class="service">Online Astrology Consultation</div>
+        <div class="service">Numerology</div>
+        <div class="service">Palmistry</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="branches">
+    <div class="container">
+      <h2 class="section-title">Our Branches</h2>
+      <div class="branches">
+        <div class="branch">
+          <h3>Branch 1 – Podanur</h3>
+          <p>Nadar Colony Road, Amman Nagar</p>
+        </div>
+        <div class="branch">
+          <h3>Branch 2 – Poomarket</h3>
+          <p>Sukrawarpet Bus Stop</p>
+        </div>
+        <div class="branch">
+          <h3>Branch 3 – Pallapalayam</h3>
+          <p>Vinayakar Kovil Bus Stop</p>
+        </div>
+        <div class="branch">
+          <h3>Branch 4 – Sulur</h3>
+          <p>Opp. Government Hospital</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <h2 class="section-title">Contact Us</h2>
+      <div class="card">
+        <div class="contact-grid">
+          <div class="contact-item">
+            <h3>Phone</h3>
+            <p>95002 80673</p>
+          </div>
+          <div class="contact-item">
+            <h3>WhatsApp</h3>
+            <p>95002 80673</p>
+          </div>
+          <div class="contact-item">
+            <h3>Website</h3>
+            <p>www.guruvaramswamikal.com</p>
+          </div>
+        </div>
+        <div class="cta">
+          <a class="btn" href="https://wa.me/919500280673" target="_blank">Chat on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Guruvaaram Swamikal Kerala Jyothida Nilayam. All Rights Reserved.
+  </footer>
+</body>
+</html>
